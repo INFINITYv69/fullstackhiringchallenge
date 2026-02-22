@@ -50,3 +50,4 @@ To output the final, optimized bundle into the `dist/` directory, run:
 ```bash
 npm run build
 ```
+Submission for Neugence Hiring Challenge
